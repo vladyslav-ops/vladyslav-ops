@@ -1,8 +1,8 @@
 # Vladislav [Your Last Name]
 **DevOps Engineer**
 
-[Location: City, Country/Remote] | [Phone Number] 
-[Email Address] | [LinkedIn Profile URL] | [GitHub/Portfolio URL]
+[Location: Kyiv, Ukraine/Remote] |
+[email@vladyslav-ops.com] | [LinkedIn - linkedin.com/in/vladyslav-ops]
 
 ---
 
